@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Pictorialer</title>
-  <meta name="description" content="Pictorialer privacy policy. No sign-up, no ads, no tracking. Only anonymous usage statistics.">
+  <meta name="description" content="Pictorialer privacy policy. No sign-up, no ads, no tracking, no usage statistics.">
   <link rel="icon" href="assets/img/icon.png">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js"></script>
@@ -32,16 +32,16 @@
 <!-- ═════════════ English ═════════════ -->
 <div data-l="en">
   <h1>Privacy Policy</h1>
-  <p class="date">Effective date: November 25, 2026</p>
+  <p class="date">Effective date: November 30, 2026</p>
 
   <p>This policy explains how the Pictorialer app ("the app"), provided by 화보가 (Pictorialer) ("we"), handles your information.</p>
 
   <h2>1. Summary</h2>
   <ul>
     <li>No sign-up, no accounts, no advertising, and no tracking.</li>
-    <li>We never collect your name, email, phone number, photos, or precise location.</li>
-    <li>To improve the app, we collect <strong>anonymous usage statistics</strong> through Google Analytics for Firebase (section 6). <strong>We do not collect usage statistics from users in the EU, EEA, UK, or Switzerland</strong> (section 6.1).</li>
-    <li>The two phones talk to each other directly over Bluetooth. Every feature works without an internet connection; only buying or restoring Live View Remote needs one. Statistics are sent later, when the phone is online.</li>
+    <li>We do not collect your name, email, phone number, photos, or location, and the app has no usage statistics (analytics).</li>
+    <li>On Android only, Google parts inside the app (the QR reader and Google Play Billing) may send diagnostic data to Google (section 6).</li>
+    <li>The two phones talk to each other directly over Bluetooth. Every feature works without an internet connection; only buying or restoring Live View Remote needs one.</li>
   </ul>
 
   <h2>2. Permissions the app uses</h2>
@@ -52,7 +52,7 @@
     <tr><td>Photos (add only)</td><td>To save the photos you take to the Photos / Gallery app on the camera phone. The app does not read your other photos.</td></tr>
     <tr><td>Location (Android 11 and older only)</td><td>Older Android versions require this permission to search for Bluetooth devices. The app never reads or stores your location.</td></tr>
     <tr><td>Microphone (iPhone setting only)</td><td>The camera feature requires this setting on iPhone. The app only takes photos and never records sound.</td></tr>
-    <tr><td>Internet</td><td>Used only for in-app purchases (buying, and checking your purchase with Apple or Google, section 5) and to send anonymous usage statistics (section 6). The camera and remote features do not use the internet.</td></tr>
+    <tr><td>Internet</td><td>Used for in-app purchases (buying, and checking your purchase with Apple or Google, section 5). On Android, Google parts may also use it to send diagnostic data to Google (section 6). The camera and remote features do not use the internet.</td></tr>
   </table>
   <p>You can turn the camera, Bluetooth, and photo permissions off at any time in your phone's settings. Some features will then stop working.</p>
 
@@ -60,38 +60,30 @@
   <p>Photos are saved only on the camera phone. The live view image is sent only to the paired remote phone over Bluetooth, is shown on screen, and is not saved. Photos and live view images are never uploaded to the internet.</p>
 
   <h2>4. Information stored on your phone</h2>
-  <p>The app saves the following only on your own phone: your language setting, whether you have bought Live View Remote, and the country of your App Store or Google Play account (used only to decide whether usage statistics may be collected, section 6.1). This information is not sent to us and is deleted when you delete the app.</p>
+  <p>The app saves the following only on your own phone: your language setting and whether you have bought Live View Remote. This information is not sent to us and is deleted when you delete the app.</p>
 
   <h2>5. In-app purchases</h2>
-  <p>Purchases are processed by Apple (App Store) or Google (Google Play) under their own privacy policies. We never receive your name, card number, or other payment details. To unlock and lock Live View Remote correctly, the app checks your purchase status directly with Apple or Google from your phone: whether you have bought it, whether a payment is still pending, and whether it was refunded. A refunded purchase locks Live View Remote again. The app also reads the country of your store account. This information is not sent to us.</p>
+  <p>Purchases are processed by Apple (App Store) or Google (Google Play) under their own privacy policies. We never receive your name, card number, or other payment details. To unlock and lock Live View Remote correctly, the app checks your purchase status directly with Apple or Google from your phone: whether you have bought it, whether a payment is still pending, and whether it was refunded. A refunded purchase locks Live View Remote again. This information is not sent to us.</p>
 
-  <h2>6. Usage statistics (Google Analytics for Firebase)</h2>
-  <p>We use Google Analytics for Firebase, provided by Google LLC, to understand how the app is used, find problems, and improve it.</p>
+  <h2>6. Diagnostic data sent to Google (Android only)</h2>
+  <p>We do not collect usage statistics, and we run no server that receives your information. On Android, the app includes parts made by Google. They may send the following to Google LLC when the phone is online. The QR reader encrypts this data in transit. We do not receive any of it.</p>
   <table>
-    <tr><th>What is collected</th><td>
-      <ul>
-        <li>How the app is used: app opens, which buttons and screens are used (for example Simple or Live View Remote, shutter presses, timer settings, camera flips, language changes), whether the two phones connected and the reason if they did not, whether the purchase popup was shown, whether a purchase was made or restored (including its price and currency), and how many photos were taken (never the photos themselves)</li>
-        <li>Device and app information: device model, operating system and version, app version, language, approximate country or region</li>
-        <li>A random app ID created when the app is installed (changes if you reinstall the app)</li>
-      </ul>
-    </td></tr>
-    <tr><th>Never collected</th><td>Name, email, phone number, photos, live view images, QR code contents, Bluetooth device names, precise location, advertising ID</td></tr>
-    <tr><th>Purpose</th><td>Usage analysis, fixing connection problems, and improving features</td></tr>
-    <tr><th>Where it goes</th><td>Google LLC servers, including in the United States</td></tr>
-    <tr><th>How long it is kept</th><td>Up to 14 months, then deleted automatically</td></tr>
+    <tr><th>Part</th><td>QR reader (Google ML Kit barcode scanning) and Google Play Billing</td></tr>
+    <tr><th>What the QR reader may send</th><td>Device information (manufacturer, model, OS version), app information (package name, version), an identifier created for each installation (not intended to identify a person or device), performance (processing time), image format and size, and error codes</td></tr>
+    <tr><th>Never sent by the QR reader</th><td>Camera images and QR code contents: they are processed only on your phone</td></tr>
+    <tr><th>Purpose</th><td>Google's diagnostics and usage analysis of these parts</td></tr>
+    <tr><th>Where it goes</th><td>Google LLC servers, including in the United States, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>)</td></tr>
   </table>
-  <p>Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. On Android, the QR reader (Google ML Kit) and Google Play Billing may also send anonymous diagnostic data to Google (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>).</p>
-  <p>To stop the collection, delete the app. To request deletion of collected statistics, contact us (section 9).</p>
+  <p>The iPhone app does not include these parts.</p>
 
   <h3>6.1 Users in the EU, EEA, UK, and Switzerland</h3>
-  <p>If your App Store or Google Play country is in the European Union, the European Economic Area (Iceland, Liechtenstein, Norway), the United Kingdom, or Switzerland, <strong>the app does not collect or send any usage statistics</strong>. Statistics are turned off by default and are only turned on after the app confirms that your store country is outside these regions. If the country cannot be confirmed, statistics stay off.</p>
-  <p>For these users, the app processes only the following:</p>
+  <p>The app processes only the following:</p>
   <ul>
-    <li>Your language setting, purchase status, and store country, stored only on your phone, and the purchase check with Apple or Google described in section 5. This is needed to provide the app and the Live View Remote you bought (legal basis: performance of a contract, Art. 6(1)(b) GDPR). The store country is used only to keep usage statistics turned off in these regions.</li>
+    <li>Your language setting and purchase status, stored only on your phone, and the purchase check with Apple or Google described in section 5. This is needed to provide the app and the Live View Remote you bought (legal basis: performance of a contract, Art. 6(1)(b) GDPR).</li>
     <li>In-app purchases, processed by Apple or Google as independent controllers under their own privacy policies (section 5).</li>
-    <li>On Android only, the QR reader (Google ML Kit) and Google Play Billing may send anonymous diagnostic data to Google, which we use to keep these features working (legal basis: legitimate interests, Art. 6(1)(f) GDPR).</li>
+    <li>On Android only, the QR reader (Google ML Kit) and Google Play Billing may send diagnostic data to Google (section 6), which is part of how these features work (legal basis: legitimate interests, Art. 6(1)(f) GDPR).</li>
   </ul>
-  <p>Under the GDPR and UK GDPR, you have the right to access, correct, delete, restrict, or object to the processing of your data, the right to data portability, and the right to lodge a complaint with your local data protection authority. Because we do not collect statistics or any account information from you, we usually hold no personal data about you. To exercise your rights, contact us (section 9).</p>
+  <p>Under the GDPR and UK GDPR, you have the right to access, correct, delete, restrict, or object to the processing of your data, the right to data portability, and the right to lodge a complaint with your local data protection authority. Because we do not collect statistics or any account information, we usually hold no personal data about you. To exercise your rights, contact us (section 9).</p>
 
   <h2>7. Children</h2>
   <p>The app is not directed at children and does not knowingly collect personal information from children.</p>
@@ -106,31 +98,27 @@
 <!-- ═════════════ 한국어 ═════════════ -->
 <div data-l="ko">
   <h1>개인정보 처리방침</h1>
-  <p class="date">시행일: 2026년 11월 25일</p>
+  <p class="date">시행일: 2026년 11월 30일</p>
 
   <p>화보가 (Pictorialer)(이하 "회사")는 Pictorialer 앱(이하 "앱")을 이용하는 분의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다.</p>
 
   <h2>1. 요약</h2>
   <ul>
     <li>회원가입, 계정, 광고, 추적 기능이 없습니다.</li>
-    <li>이름, 이메일, 전화번호, 사진, 정확한 위치는 수집하지 않습니다.</li>
-    <li>앱 개선을 위해 Google 애널리틱스(Firebase)로 <strong>익명 사용 통계</strong>를 수집합니다 (2항, 7항). <strong>유럽연합(EU)·유럽경제지역(EEA)·영국·스위스 이용자의 사용 통계는 수집하지 않습니다</strong> (9-1항).</li>
-    <li>두 폰은 블루투스로 직접 연결되고, 라이브 리모컨의 구매와 구매 복원을 제외한 모든 기능은 인터넷 없이 동작합니다. 통계는 폰이 인터넷에 연결될 때 전송됩니다.</li>
+    <li>이름, 이메일, 전화번호, 사진, 위치를 수집하지 않으며, 사용 통계(애널리틱스)도 수집하지 않습니다.</li>
+    <li>Android에서만, 앱에 들어 있는 Google 부품(QR 인식, Google Play 결제)이 진단 정보를 Google에 보낼 수 있습니다 (2항, 7항).</li>
+    <li>두 폰은 블루투스로 직접 연결되고, 라이브 리모컨의 구매와 구매 복원을 제외한 모든 기능은 인터넷 없이 동작합니다.</li>
   </ul>
 
   <h2>2. 수집하는 정보와 목적</h2>
+  <p>회사는 개인정보와 사용 통계를 수집하지 않으며, 정보를 받는 서버를 운영하지 않습니다. 다만 Android 앱에 들어 있는 Google 부품이 폰이 인터넷에 연결되어 있을 때 아래 정보를 Google에 보낼 수 있습니다. 회사는 이 정보를 받지 않습니다.</p>
   <table>
-    <tr><th>수집 항목</th><td>
-      <ul>
-        <li>앱 이용 기록: 앱 실행, 사용한 버튼과 화면(일반·라이브 리모컨, 셔터, 타이머 설정, 카메라 전환, 언어 변경 등), 두 폰의 연결 성공 여부와 실패 원인, 결제 안내 표시, 구매·구매 복원 여부(구매 가격과 통화 포함), 촬영한 사진 수(사진 자체는 아님)</li>
-        <li>기기·앱 정보: 기기 모델, 운영체제와 버전, 앱 버전, 언어, 대략적인 국가·지역</li>
-        <li>앱 설치 시 만들어지는 임의의 앱 식별값 (앱을 다시 설치하면 바뀜)</li>
-      </ul>
-    </td></tr>
-    <tr><th>수집하지 않는 정보</th><td>이름, 이메일, 전화번호, 사진, 라이브 화면, QR 코드 내용, 블루투스 기기 이름, 정확한 위치, 광고 식별자</td></tr>
-    <tr><th>수집 방법</th><td>앱 사용 중 자동 수집 (Google 애널리틱스 for Firebase)</td></tr>
-    <tr><th>목적</th><td>이용 현황 분석, 연결 오류 해결, 기능 개선</td></tr>
+    <tr><th>부품</th><td>QR 인식 부품(Google ML Kit 바코드 스캔), Google Play 결제 부품</td></tr>
+    <tr><th>QR 인식 부품이 보낼 수 있는 항목</th><td>기기 정보(제조사, 모델, 운영체제 버전), 앱 정보(패키지 이름, 버전), 설치별 식별값(개인이나 기기를 식별하려는 값이 아님), 성능(처리 시간), 이미지 형식과 크기, 오류 코드</td></tr>
+    <tr><th>QR 인식 부품이 보내지 않는 정보</th><td>카메라 화면과 QR 코드 내용 (폰 안에서만 처리)</td></tr>
+    <tr><th>목적</th><td>Google의 해당 부품 진단 및 사용 분석</td></tr>
   </table>
+  <p>iPhone 앱에는 이 부품이 들어 있지 않습니다.</p>
 
   <h2>3. 앱이 사용하는 권한</h2>
   <table>
@@ -140,7 +128,7 @@
     <tr><td>사진 (추가만)</td><td>찍은 사진을 카메라 폰의 사진(갤러리) 앱에 저장. 다른 사진은 읽지 않음</td></tr>
     <tr><td>위치 (Android 11 이하만)</td><td>구형 Android에서 블루투스 기기 검색에 필요한 권한. 위치 정보는 읽거나 저장하지 않음</td></tr>
     <tr><td>마이크 (iPhone 설정만)</td><td>iPhone 카메라 기능에 필요한 설정. 앱은 사진만 찍고 소리는 녹음하지 않음</td></tr>
-    <tr><td>인터넷</td><td>인앱 결제(구매, Apple·Google에 구매 상태 확인, 6항)와 익명 사용 통계 전송에만 사용. 촬영·리모컨 기능은 인터넷을 쓰지 않음</td></tr>
+    <tr><td>인터넷</td><td>인앱 결제(구매, Apple·Google에 구매 상태 확인, 6항)에 사용. Android에서는 Google 부품의 진단 정보 전송(2항)에도 사용될 수 있음. 촬영·리모컨 기능은 인터넷을 쓰지 않음</td></tr>
   </table>
   <p>카메라·블루투스·사진 권한은 폰 설정에서 언제든지 끌 수 있으며, 이 경우 일부 기능을 사용할 수 없습니다.</p>
 
@@ -148,41 +136,31 @@
   <p>사진은 카메라 폰에만 저장됩니다. 라이브 화면은 연결된 리모컨 폰에 블루투스로만 전송되어 화면에 보여질 뿐 저장되지 않습니다. 사진과 라이브 화면은 인터넷으로 전송되지 않습니다.</p>
 
   <h2>5. 폰에 저장되는 정보</h2>
-  <p>앱은 언어 설정, 라이브 리모컨 구매 여부, App Store 또는 Google Play 계정의 국가(사용 통계 수집 여부 판단에만 사용, 9-1항)를 사용자의 폰 안에만 저장합니다. 이 정보는 회사로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+  <p>앱은 언어 설정과 라이브 리모컨 구매 여부를 사용자의 폰 안에만 저장합니다. 이 정보는 회사로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
 
   <h2>6. 인앱 결제</h2>
-  <p>결제는 Apple(App Store) 또는 Google(Google Play)이 각자의 개인정보 처리방침에 따라 처리합니다. 회사는 이름, 카드 번호 등 결제 정보를 받지 않습니다. 앱은 라이브 리모컨을 올바르게 열고 잠그기 위해 폰에서 Apple 또는 Google에 구매 상태(구매 여부, 결제 대기 여부, 환불 여부)를 직접 확인하며, 환불된 구매는 라이브 리모컨이 다시 잠깁니다. 또한 스토어 계정의 국가를 확인합니다. 이 정보는 회사로 전송되지 않습니다.</p>
+  <p>결제는 Apple(App Store) 또는 Google(Google Play)이 각자의 개인정보 처리방침에 따라 처리합니다. 회사는 이름, 카드 번호 등 결제 정보를 받지 않습니다. 앱은 라이브 리모컨을 올바르게 열고 잠그기 위해 폰에서 Apple 또는 Google에 구매 상태(구매 여부, 결제 대기 여부, 환불 여부)를 직접 확인하며, 환불된 구매는 라이브 리모컨이 다시 잠깁니다. 이 정보는 회사로 전송되지 않습니다.</p>
 
-  <h2>7. 처리 위탁 및 국외 이전</h2>
-  <p>회사는 사용 통계 분석을 아래와 같이 위탁하며, 이에 따라 정보가 국외로 이전됩니다.</p>
-  <table>
-    <tr><th>이전받는 자</th><td>Google LLC (연락처: <a href="https://support.google.com/policies">Google 개인정보 문의</a>)</td></tr>
-    <tr><th>이전 국가</th><td>미국 등 Google 데이터센터 소재 국가</td></tr>
-    <tr><th>이전 시기와 방법</th><td>앱 사용 중 인터넷 연결 시 수시로 네트워크를 통해 전송</td></tr>
-    <tr><th>이전 항목</th><td>2항의 수집 항목</td></tr>
-    <tr><th>이용 목적</th><td>앱 이용 통계 분석</td></tr>
-    <tr><th>보유 기간</th><td>최대 14개월 후 자동 삭제</td></tr>
-  </table>
-  <p>국외 이전을 원하지 않으시면 앱을 삭제하여 수집을 중단할 수 있습니다. 이 경우 앱을 사용할 수 없습니다. Google은 이 정보를 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 따라 처리합니다. Android에서는 QR 인식 부품(Google ML Kit)과 Google Play 결제 부품도 익명 진단 정보를 Google에 보낼 수 있습니다 (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개</a>). 회사는 이 밖에 정보를 제3자에게 제공하지 않습니다.</p>
+  <h2>7. Google로의 전송 (Android만)</h2>
+  <p>2항의 진단 정보는 폰이 인터넷에 연결되어 있을 때 Google 부품이 Google LLC(미국 등 Google 데이터센터 소재 국가)로 직접 전송하며(QR 인식 부품은 암호화하여 전송), Google이 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에 따라 처리합니다 (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개</a>, 연락처: <a href="https://support.google.com/policies">Google 개인정보 문의</a>). 전송을 원하지 않으시면 앱을 삭제해 주세요. 회사는 이 밖에 정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다.</p>
 
   <h2>8. 보유 기간 및 파기</h2>
-  <p>사용 통계는 Google 애널리틱스에 최대 14개월 보관된 뒤 자동으로 삭제됩니다. 폰에 저장된 설정 정보는 앱 삭제 시 즉시 삭제됩니다.</p>
+  <p>회사가 보관하는 이용자 정보는 없습니다. 폰에 저장된 설정 정보는 앱 삭제 시 즉시 삭제됩니다. Google에 전송된 진단 정보의 보관은 Google 개인정보처리방침에 따릅니다.</p>
 
   <h2>9. 이용자의 권리</h2>
-  <p>이용자는 개인정보 열람·정정·삭제·처리정지를 요청할 수 있습니다. 앱을 삭제하면 통계 수집이 중단되며, 이미 수집된 통계의 삭제를 원하시면 아래 연락처로 요청해 주세요.</p>
+  <p>이용자는 개인정보 열람·정정·삭제·처리정지를 요청할 수 있습니다. 아래 연락처로 요청해 주세요. 회사는 개인정보를 수집하지 않으므로 보통 보유한 정보가 없습니다.</p>
 
   <h3>9-1. 유럽연합(EU)·유럽경제지역(EEA)·영국·스위스 이용자</h3>
-  <p>App Store 또는 Google Play 계정의 국가가 유럽연합, 유럽경제지역(아이슬란드·리히텐슈타인·노르웨이), 영국, 스위스인 경우 <strong>앱은 사용 통계를 수집하거나 전송하지 않습니다</strong>. 사용 통계는 기본적으로 꺼져 있으며, 앱이 스토어 국가가 이 지역이 아님을 확인한 뒤에만 켜집니다. 국가를 확인할 수 없으면 꺼진 상태를 유지합니다.</p>
   <p>이 지역 이용자에 대해 앱은 다음만 처리합니다.</p>
   <ul>
-    <li>폰에만 저장되는 언어 설정, 구매 여부, 스토어 국가와 6항의 Apple·Google 구매 상태 확인: 앱과 구매한 라이브 리모컨 제공에 필요 (근거: 계약 이행, GDPR 제6조 제1항 b호). 스토어 국가는 이 지역에서 사용 통계를 꺼 두는 데에만 사용</li>
+    <li>폰에만 저장되는 언어 설정, 구매 여부와 6항의 Apple·Google 구매 상태 확인: 앱과 구매한 라이브 리모컨 제공에 필요 (근거: 계약 이행, GDPR 제6조 제1항 b호).</li>
     <li>인앱 결제: Apple 또는 Google이 독립적인 처리자로서 각자의 방침에 따라 처리 (6항)</li>
-    <li>Android에서만, QR 인식 부품(Google ML Kit)과 Google Play 결제 부품이 Google에 보낼 수 있는 익명 진단 정보: 해당 기능의 정상 동작 유지 (근거: 정당한 이익, GDPR 제6조 제1항 f호)</li>
+    <li>Android에서만, QR 인식 부품(Google ML Kit)과 Google Play 결제 부품이 Google에 보낼 수 있는 진단 정보(2항): 해당 기능의 정상 동작 유지 (근거: 정당한 이익, GDPR 제6조 제1항 f호)</li>
   </ul>
-  <p>GDPR 및 영국 GDPR에 따라 이용자는 열람·정정·삭제·처리 제한·처리 반대·이동을 요청할 권리와, 거주 국가의 개인정보 감독기관에 민원을 제기할 권리가 있습니다. 회사는 이 지역 이용자의 통계나 계정 정보를 수집하지 않으므로 보통 보유한 개인정보가 없습니다. 권리 행사는 아래 연락처로 요청해 주세요.</p>
+  <p>GDPR 및 영국 GDPR에 따라 이용자는 열람·정정·삭제·처리 제한·처리 반대·이동을 요청할 권리와, 거주 국가의 개인정보 감독기관에 민원을 제기할 권리가 있습니다. 회사는 통계나 계정 정보를 수집하지 않으므로 보통 보유한 개인정보가 없습니다. 권리 행사는 아래 연락처로 요청해 주세요.</p>
 
   <h2>10. 안전성 확보 조치</h2>
-  <p>회사는 이름·연락처 등 개인을 식별할 수 있는 정보를 수집하지 않으며, 통계 정보는 Google의 보안 체계 안에서 처리됩니다. 통계 관리 화면은 회사 담당자 계정만 접근할 수 있습니다.</p>
+  <p>회사는 이름·연락처 등 개인을 식별할 수 있는 정보를 수집하지 않습니다. 두 폰 사이의 통신은 QR 코드로 나눈 비밀값으로 상대를 확인한 뒤에만 이루어집니다.</p>
 
   <h2>11. 아동의 개인정보</h2>
   <p>앱은 아동을 대상으로 하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
@@ -197,16 +175,16 @@
 <!-- ═════════════ 日本語 ═════════════ -->
 <div data-l="ja">
   <h1>プライバシーポリシー</h1>
-  <p class="date">施行日：2026年11月25日</p>
+  <p class="date">施行日：2026年11月30日</p>
 
   <p>本ポリシーは、화보가 (Pictorialer)（以下「当社」）が提供するアプリ「Pictorialer」（以下「本アプリ」）における情報の取り扱いについて説明します。</p>
 
   <h2>1. 概要</h2>
   <ul>
     <li>会員登録、アカウント、広告、トラッキングはありません。</li>
-    <li>氏名、メールアドレス、電話番号、写真、正確な位置情報は収集しません。</li>
-    <li>アプリの改善のため、Google アナリティクス（Firebase）で<strong>匿名の利用統計</strong>を収集します（第6項）。<strong>EU・EEA・英国・スイスのユーザーの利用統計は収集しません</strong>（第6-1項）。</li>
-    <li>2台のスマホはBluetoothで直接つながり、ライブリモコンの購入と購入の復元を除くすべての機能はインターネットなしで動作します。統計はスマホがインターネットに接続されたときに送信されます。</li>
+    <li>氏名、メールアドレス、電話番号、写真、位置情報を収集せず、利用統計（アナリティクス）も収集しません。</li>
+    <li>Androidのみ、アプリに含まれるGoogleの部品（QR読み取り、Google Play 請求サービス）が診断情報をGoogleに送信する場合があります（第6項）。</li>
+    <li>2台のスマホはBluetoothで直接つながり、ライブリモコンの購入と購入の復元を除くすべての機能はインターネットなしで動作します。</li>
   </ul>
 
   <h2>2. 本アプリが使用する権限</h2>
@@ -217,7 +195,7 @@
     <tr><td>写真（追加のみ）</td><td>撮影した写真をカメラ側スマホの写真（ギャラリー）アプリに保存するため。他の写真は読み取りません</td></tr>
     <tr><td>位置情報（Android 11以前のみ）</td><td>古いAndroidでBluetooth機器を探すために必要な権限です。位置情報を読み取ったり保存したりすることはありません</td></tr>
     <tr><td>マイク（iPhoneの設定のみ）</td><td>iPhoneのカメラ機能に必要な設定です。本アプリは写真のみを撮影し、音声は録音しません</td></tr>
-    <tr><td>インターネット</td><td>アプリ内課金（購入、AppleまたはGoogleでの購入状況の確認、第5項）と匿名の利用統計の送信にのみ使用します。撮影・リモコン機能はインターネットを使いません</td></tr>
+    <tr><td>インターネット</td><td>アプリ内課金（購入、AppleまたはGoogleでの購入状況の確認、第5項）に使用します。Androidでは、Googleの部品による診断情報の送信（第6項）にも使用される場合があります。撮影・リモコン機能はインターネットを使いません</td></tr>
   </table>
   <p>カメラ・Bluetooth・写真の権限はスマホの設定からいつでもオフにできます。その場合、一部の機能が使えなくなります。</p>
 
@@ -225,38 +203,30 @@
   <p>写真はカメラ側のスマホにのみ保存されます。ライブ映像は接続したリモコン側のスマホにBluetoothで送られて表示されるだけで、保存されません。写真とライブ映像がインターネットに送信されることはありません。</p>
 
   <h2>4. スマホに保存される情報</h2>
-  <p>本アプリは、言語設定、ライブリモコンの購入状況、App StoreまたはGoogle Playアカウントの国・地域（利用統計を収集するかどうかの判断にのみ使用、第6-1項）をお使いのスマホ内にのみ保存します。これらの情報が当社に送信されることはなく、アプリを削除すると一緒に削除されます。</p>
+  <p>本アプリは、言語設定とライブリモコンの購入状況をお使いのスマホ内にのみ保存します。これらの情報が当社に送信されることはなく、アプリを削除すると一緒に削除されます。</p>
 
   <h2>5. アプリ内課金</h2>
-  <p>お支払いはApple（App Store）またはGoogle（Google Play）が各社のプライバシーポリシーに基づいて処理します。当社が氏名やカード番号などの決済情報を受け取ることはありません。本アプリはライブリモコンを正しく利用できるようにするため、スマホからAppleまたはGoogleに購入状況（購入の有無、支払いが保留中かどうか、返金の有無）を直接確認し、返金された場合はライブリモコンが再びロックされます。また、ストアアカウントの国・地域を確認します。これらの情報が当社に送信されることはありません。</p>
+  <p>お支払いはApple（App Store）またはGoogle（Google Play）が各社のプライバシーポリシーに基づいて処理します。当社が氏名やカード番号などの決済情報を受け取ることはありません。本アプリはライブリモコンを正しく利用できるようにするため、スマホからAppleまたはGoogleに購入状況（購入の有無、支払いが保留中かどうか、返金の有無）を直接確認し、返金された場合はライブリモコンが再びロックされます。これらの情報が当社に送信されることはありません。</p>
 
-  <h2>6. 利用統計（Google アナリティクス for Firebase）</h2>
-  <p>当社は、アプリの利用状況の把握、不具合の発見、改善のために、Google LLCが提供するGoogle アナリティクス for Firebaseを使用しています。</p>
+  <h2>6. Googleに送信される診断情報（Androidのみ）</h2>
+  <p>当社は利用統計を収集せず、お客様の情報を受け取るサーバーも運営していません。Android版アプリにはGoogleの部品が含まれており、スマホがインターネットに接続されているときに、次の情報をGoogle LLCに送信する場合があります（QR読み取り部品は暗号化して送信します）。当社がこの情報を受け取ることはありません。</p>
   <table>
-    <tr><th>収集する情報</th><td>
-      <ul>
-        <li>アプリの利用状況：アプリの起動、使用したボタンや画面（シンプル・ライブリモコン、シャッター、タイマー設定、カメラ切り替え、言語変更など）、2台の接続の成否とうまくいかなかった理由、購入案内の表示、購入・購入の復元の有無（購入の価格と通貨を含む）、撮影した写真の枚数（写真そのものは含みません）</li>
-        <li>端末とアプリの情報：端末モデル、OSとバージョン、アプリのバージョン、言語、おおよその国・地域</li>
-        <li>アプリのインストール時に作られるランダムなアプリID（再インストールすると変わります）</li>
-      </ul>
-    </td></tr>
-    <tr><th>収集しない情報</th><td>氏名、メールアドレス、電話番号、写真、ライブ映像、QRコードの内容、Bluetooth機器の名前、正確な位置情報、広告ID</td></tr>
-    <tr><th>目的</th><td>利用状況の分析、接続トラブルの解決、機能の改善</td></tr>
-    <tr><th>送信先</th><td>Google LLCのサーバー（米国を含む）</td></tr>
-    <tr><th>保存期間</th><td>最長14か月後に自動で削除</td></tr>
+    <tr><th>部品</th><td>QR読み取り部品（Google ML Kit バーコードスキャン）、Google Play 請求サービス</td></tr>
+    <tr><th>QR読み取り部品が送信する場合がある情報</th><td>端末情報（メーカー、モデル、OSバージョン）、アプリ情報（パッケージ名、バージョン）、インストールごとの識別子（個人や端末の特定を目的としないもの）、性能（処理時間）、画像の形式とサイズ、エラーコード</td></tr>
+    <tr><th>QR読み取り部品が送信しない情報</th><td>カメラの映像とQRコードの内容（スマホ内でのみ処理）</td></tr>
+    <tr><th>目的</th><td>Googleによる部品の診断と利用分析</td></tr>
+    <tr><th>送信先</th><td>Google LLCのサーバー（米国を含む）。<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>に基づいて取り扱われます（<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kitのデータ開示</a>）</td></tr>
   </table>
-  <p>Googleはこの情報を<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>に基づいて取り扱います。Androidでは、QR読み取り部品（Google ML Kit）とGoogle Play 請求サービスも匿名の診断情報をGoogleに送信する場合があります（<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kitのデータ開示</a>）。</p>
-  <p>収集を止めるにはアプリを削除してください。収集済みの統計の削除をご希望の場合は、当社までご連絡ください（第9項）。</p>
+  <p>iPhone版アプリにはこれらの部品は含まれていません。</p>
 
   <h3>6-1. EU・EEA・英国・スイスのユーザー</h3>
-  <p>App StoreまたはGoogle Playの国・地域が、欧州連合（EU）、欧州経済領域（アイスランド・リヒテンシュタイン・ノルウェー）、英国、スイスの場合、<strong>本アプリは利用統計を収集・送信しません</strong>。利用統計は初期状態でオフになっており、ストアの国・地域がこれらの地域でないことを確認した後にのみオンになります。国・地域を確認できない場合はオフのままです。</p>
   <p>これらの地域のユーザーについて、本アプリが取り扱うのは以下のみです。</p>
   <ul>
-    <li>スマホ内にのみ保存される言語設定・購入状況・ストアの国・地域と、第5項のAppleまたはGoogleでの購入状況の確認：アプリと購入したライブリモコンの提供に必要（根拠：契約の履行、GDPR第6条第1項(b)）。ストアの国・地域は、これらの地域で利用統計をオフにしておくためにのみ使用</li>
+    <li>スマホ内にのみ保存される言語設定・購入状況と、第5項のAppleまたはGoogleでの購入状況の確認：アプリと購入したライブリモコンの提供に必要（根拠：契約の履行、GDPR第6条第1項(b)）</li>
     <li>アプリ内課金：AppleまたはGoogleが独立した管理者として各社のポリシーに基づいて処理（第5項）</li>
-    <li>Androidのみ、QR読み取り部品（Google ML Kit）とGoogle Play 請求サービスがGoogleに送信する場合がある匿名の診断情報：これらの機能を正常に保つため（根拠：正当な利益、GDPR第6条第1項(f)）</li>
+    <li>Androidのみ、QR読み取り部品（Google ML Kit）とGoogle Play 請求サービスがGoogleに送信する場合がある診断情報（第6項）：これらの機能を正常に保つため（根拠：正当な利益、GDPR第6条第1項(f)）</li>
   </ul>
-  <p>GDPRおよび英国GDPRに基づき、ユーザーはアクセス・訂正・削除・処理の制限・異議・データポータビリティの権利、およびお住まいの国のデータ保護当局に苦情を申し立てる権利を有します。当社はこれらの地域のユーザーの統計やアカウント情報を収集しないため、通常、個人データを保有していません。権利の行使は当社までご連絡ください（第9項）。</p>
+  <p>GDPRおよび英国GDPRに基づき、ユーザーはアクセス・訂正・削除・処理の制限・異議・データポータビリティの権利、およびお住まいの国のデータ保護当局に苦情を申し立てる権利を有します。当社は統計やアカウント情報を収集しないため、通常、個人データを保有していません。権利の行使は当社までご連絡ください（第9項）。</p>
 
   <h2>7. お子様の情報</h2>
   <p>本アプリはお子様を対象としておらず、お子様の個人情報を意図的に収集することはありません。</p>
